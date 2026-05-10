@@ -1,0 +1,11 @@
+<configuration>
+    <input>
+        <net-file value="nguyen.net.xml"/>
+        <route-files value="nguyen.rou.xml"/>
+        <additional-files value="nguyen.add.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+    </time>
+</configuration>

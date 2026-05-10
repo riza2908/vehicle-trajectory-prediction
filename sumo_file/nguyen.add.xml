@@ -1,0 +1,4 @@
+<additional>
+    <device.rerouting.probability value="1.0"/>
+    <device.rerouting.period value="60"/>
+</additional>
